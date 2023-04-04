@@ -53,3 +53,5 @@ Inside the response is the following
     `]`
 `}`
 
+### Parameters
+Parameter1 
