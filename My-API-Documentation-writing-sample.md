@@ -26,7 +26,7 @@ GET option is only possible for this request. The endpoint is
  
 and responses
 
-Code `200 OK`
+#### Code `200 OK`
 
 Inside the response is the following
 
