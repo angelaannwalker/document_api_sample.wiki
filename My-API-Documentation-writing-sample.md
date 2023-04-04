@@ -24,4 +24,32 @@ As a developer you can use the Stripe API to check a balance on a credit card
 GET option is only possible for this request. The endpoint is 
 `{{baseUrl}}/v1/balance `
  
+and responses
+
+Code `200 OK`
+
+Inside the response is the following
+
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "aud",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "aud",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `]`
+`}`
 
