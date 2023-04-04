@@ -21,6 +21,7 @@ what can you expect
 ## Functionality
 what you can do with this API
 As a developer you can use the Stripe API to check a balance on a credit card
-GET option is only possible for this request. The endpoint is `{{baseUrl}}/v1/balance` 
+GET option is only possible for this request. The endpoint is 
+`{{baseUrl}}/v1/balance `
  
 
